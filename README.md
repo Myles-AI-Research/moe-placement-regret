@@ -205,7 +205,7 @@ python -B build.py --fetch-style --output rebuilt.pdf
 python -B check_pdf.py rebuilt.pdf
 ```
 
-The [archived Typst file](paper.typ) reproduces the [v1.6.0 edition](https://github.com/Myles-Li/moe-placement-regret/releases/tag/v1.6.0) with the instructions in that release.
+The [archived Typst file](paper.typ) reproduces the [v1.6.0 edition](https://github.com/Myles-AI-Research/moe-placement-regret/releases/tag/v1.6.0) with the instructions in that release.
 
 ## Optional public data replay
 
@@ -271,7 +271,7 @@ python -B timing_summary.py new_native.csv new_python.csv
 
 ## Attribution and licenses
 
-Suggested attribution is *MoE Placement Regret, [v1.6.1](https://github.com/Myles-Li/moe-placement-regret/releases/tag/v1.6.1), Minimax Regret in Top-4 Expert Placement from Pairwise Co-Activation*, with the linked version URL. Preserve existing credits and notices and identify modifications. The paper gives prior work and the AI assistance disclosure. The fresh four-device results are derived from rowstride's public data, credited above. This package does not redistribute the input archive.
+Suggested attribution is *MoE Placement Regret, [v1.6.1](https://github.com/Myles-AI-Research/moe-placement-regret/releases/tag/v1.6.1), Minimax Regret in Top-4 Expert Placement from Pairwise Co-Activation*, with the linked version URL. Preserve existing credits and notices and identify modifications. The paper gives prior work and the AI assistance disclosure. The fresh four-device results are derived from rowstride's public data, credited above. This package does not redistribute the input archive.
 
 * Original project Python files (except the preprint helpers below), cover.cpp, efscore.cpp, Lean sources, build settings and executable snippets are covered by the [MIT license](LICENSE-MIT). Retain its copyright and permission notices with substantial copies.
 * Original paper text, source, PDF, tables, README and FORMAL.md are covered by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The same grant applies to any rights held by the contributors in the selection and presentation of the original witness, upper-bound certificate and numerical files. No claim is made to ownership of mathematical facts, checksums or third-party material.
