@@ -1,5 +1,7 @@
 # Top-4 MoE expert placement from pair and triple counts
 
+[简体中文](README.zh.md)
+
 If two selected experts live on the same device, a dispatcher can send the token there once. Now delete the lists of four experts and keep every pair count. Can a better placement algorithm always make up for the missing lists?
 
 On one table of 32 equally loaded experts, **any fixed layout** can cost at least **19/24 of an extra destination per token** relative to an optimizer that sees the full routes. This means that for each layout some compatible workload forces the gap. The workload can differ across layouts. [MoEAtlas](https://openreview.net/forum?id=ZLsVILQZCN) and [rowstride](https://rstation.ai/problems/sparse_moe/papers/2) already showed that pair counts can miss changes or rank layouts incorrectly. Here the adversary covers every balanced layout for a single table.
